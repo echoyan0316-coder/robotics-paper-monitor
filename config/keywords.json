@@ -1,0 +1,31 @@
+{
+  "_comment": "Edit freely. Title hits use the listed weight; abstract hits get half. Case-insensitive substring match.",
+  "high": [
+    "foundation model",
+    "vision-language-action",
+    "VLA",
+    "humanoid",
+    "manipulation policy",
+    "diffusion policy",
+    "embodied"
+  ],
+  "medium": [
+    "reinforcement learning",
+    "imitation learning",
+    "world model",
+    "SLAM",
+    "grasping",
+    "dexterous",
+    "locomotion",
+    "tactile",
+    "sim-to-real",
+    "whole-body"
+  ],
+  "low": [
+    "robot",
+    "control",
+    "planning",
+    "perception",
+    "navigation"
+  ]
+}
